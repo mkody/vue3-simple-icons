@@ -1,6 +1,6 @@
 {
   "name": "@mkody/vue3-simple-icons",
-  "version": "16.38.1",
+  "version": "16.40.0",
   "homepage": "https://mkody.github.io/vue3-simple-icons",
   "description": "Simple Icons as Vue components.",
   "repository": {
@@ -33,16 +33,16 @@
     "vue": "^3"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.11",
-    "@vue/compiler-sfc": "^3.5.46",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/compiler-sfc": "^3.5.47",
     "typescript": "6.0.3",
-    "vite": "^8.3.8",
+    "vite": "^8.4.1",
     "vue": "^3.2.37",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.0"
   },
   "engines": {
     "node": ">=20.0.0",
     "pnpm": ">=10"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.27.0"
 }
